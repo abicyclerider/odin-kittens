@@ -25,7 +25,7 @@ class KittensController < ApplicationController
     @kitten = Kitten.new(kitten_params)
 
     if @kitten.save
-      rredirect_to @kitten, notice: "Kitten was successfully created."
+      redirect_to @kitten, notice: "Kitten was successfully created."
     else
       render :new, status: :unprocessable_entity
     end
